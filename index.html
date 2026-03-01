@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>app-x-121425 · family business automation (portfolio project)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: 59 130 246;
+            --primary-dark: 29 78 216;
+        }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #0a0f1a;
+        }
+        .logo-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .glass {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(63, 63, 70, 0.4);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 48px;
+            height: 3px;
+            background: rgb(var(--primary));
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 9999px;
+        }
+        .card-hover {
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 3.5rem; line-height: 1.05; }
+        }
+        .modal-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            width: 100vw;
+        }
+    </style>
+</head>
+<body class="text-zinc-100 antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold text-3xl logo-font shadow-lg">:!</div>
+                <span class="logo-font text-3xl font-bold tracking-tight">app-x-121425</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="#stack" class="hover:text-blue-400 transition">Tech</a>
+                <a href="#diagrams" class="hover:text-blue-400 transition">Diagrams</a>
+                <a href="#demo" class="hover:text-blue-400 transition">Demo</a>
+                <a href="#integrations" class="hover:text-blue-400 transition">Integrations</a>
+                <a href="#architecture" class="hover:text-blue-400 transition">Architecture</a>
+            </div>
+
+            <!-- <a href="#contact" 
+               class="px-6 py-2.5 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full font-semibold hover:brightness-110 transition shadow-md">
+                Contact
+            </a> -->
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-24 pb-20">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-10">
+                <div class="inline-flex items-center gap-3 glass px-5 py-2.5 rounded-full text-sm font-medium">
+                    <div class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse"></div>
+                    Self business Project · Full Stack · 09/2025 to Present
+                </div>
+
+                <h1 class="text-6xl lg:text-7xl font-bold tracking-tight logo-font leading-tight">
+                    Family Business<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Automation Platform</span>
+                </h1>
+
+                <p class="text-xl lg:text-2xl text-zinc-300 max-w-xl font-light leading-relaxed">
+                    This is a small system that serves a family business. It supports platforms such as: Zalo, Facebook page/groups. It is designed to optimize business operations automatically instead of performing each task manually.
+                </p>
+
+                <div class="flex flex-wrap gap-5 pt-4">
+                    <a href="#stack" 
+                       class="inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-8 py-4 rounded-full font-semibold text-lg shadow-lg transition">
+                        View Tech Stack
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#diagrams" 
+                       class="inline-flex items-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 rounded-full font-medium text-lg transition">
+                        View Diagrams
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap gap-10 pt-8 text-sm">
+                    <div>
+                        <div class="text-emerald-400 font-mono text-4xl font-bold">.NET 10</div>
+                        <div class="text-zinc-500 mt-1">backend</div>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 font-mono text-4xl font-bold">Next.js</div>
+                        <div class="text-zinc-500 mt-1">web client</div>
+                    </div>
+                    <div>
+                        <div class="text-emerald-400 font-mono text-4xl font-bold">AWS</div>
+                        <div class="text-zinc-500 mt-1">deployment</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative hidden lg:block">
+                <div class="absolute -inset-12 bg-gradient-to-br from-blue-600/20 to-indigo-600/10 blur-3xl rounded-full opacity-70"></div>
+                <div class="glass rounded-3xl p-6 shadow-2xl border border-zinc-700/50">
+                    <div class="aspect-video bg-zinc-950/70 rounded-2xl overflow-hidden relative border border-zinc-800">
+                        <div class="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px] opacity-40"></div>
+                        <div class="absolute inset-8 flex flex-col gap-5">
+                            <div class="flex justify-between items-center">
+                                <div class="h-2 w-36 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full"></div>
+                                <div class="h-2 w-24 bg-zinc-700 rounded-full"></div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-4 flex-1">
+                                <div class="bg-zinc-900/60 rounded-2xl p-5 flex flex-col justify-between border border-zinc-800/50">
+                                    <div class="text-xs text-zinc-400">Products</div>
+                                    <div class="text-5xl font-bold text-emerald-400">312</div>
+                                </div>
+                                <div class="bg-zinc-900/60 rounded-2xl p-5 flex flex-col justify-between border border-zinc-800/50">
+                                    <div class="text-xs text-zinc-400">New Orders</div>
+                                    <div class="text-5xl font-bold text-amber-400">28</div>
+                                </div>
+                                <div class="bg-zinc-900/60 rounded-2xl p-5 flex flex-col justify-between border border-zinc-800/50">
+                                    <div class="text-xs text-zinc-400">Unread Chats</div>
+                                    <div class="text-5xl font-bold text-sky-400">11</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="stack" class="py-28 border-t border-zinc-800/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-5xl lg:text-6xl font-bold tracking-tight mt-3">Tech stack</h2>
+                <p class="text-zinc-400 mt-4 text-lg max-w-2xl mx-auto">Everything I used to build the platform from scratch</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">.NET 10</div>
+                    <h3 class="text-2xl font-semibold">Core language</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">It is main backend programming</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">🐍 Python</div>
+                    <h3 class="text-2xl font-semibold">Support language</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Automation scripts & web server for third services</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">🐘 PostgreSQL</div>
+                    <h3 class="text-2xl font-semibold">Main database</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Relational storage for core logic and hangfire</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">🐳 Docker</div>
+                    <h3 class="text-2xl font-semibold">CI/CD Tool</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Containerization, Local testing, and Deploying</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">📂 Git</div>
+                    <h3 class="text-2xl font-semibold">Source</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Monolithic repo · version control</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">⚙️ Github</div>
+                    <h3 class="text-2xl font-semibold">GitHub Actions</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">CI/CD pipelines</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">⚡Hangfire</div>
+                    <h3 class="text-2xl font-semibold">Automation tool</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Background jobs (Zalo alerts)</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">☁️ AWS</div>
+                    <h3 class="text-2xl font-semibold">Deploying platform</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">VPC · EC2 · RDS · IAM (OCI under consideration)</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">🌐 NGINX</div>
+                    <h3 class="text-2xl font-semibold">Deploying tool</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Reverse proxy server</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">⚛️ Next.js</div>
+                    <h3 class="text-2xl font-semibold">Frontend (similar)</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Web application client</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">📱Kotlin</div>
+                    <h3 class="text-2xl font-semibold">Mobile (similar)</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Mobile client (native‑like)</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-8">
+                    <div class="text-4xl mb-5">🧪 XUnit</div>
+                    <h3 class="text-2xl font-semibold">Testing framework</h3>
+                    <p class="text-zinc-400 mt-2 text-sm">Unit testing (only core functions)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIAGRAMS -->
+    <section id="diagrams" class="py-28 bg-zinc-900/40">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-5xl lg:text-6xl font-bold tracking-tight">System diagrams</h2>
+                <p class="text-zinc-400 mt-4 text-lg">Design decisions & deployment flow</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="group relative overflow-hidden rounded-3xl glass cursor-pointer"
+                     onclick="openModal('deployModal')">
+                    <div class="bg-zinc-800/50 px-8 py-5 border-b border-zinc-700 flex items-center justify-between">
+                        <div class="font-semibold text-lg">Deployment architecture</div>
+                    </div>
+                    <div class="p-6">
+                        <img src="deploying-architecture.jpg" 
+                             alt="Deployment diagram"
+                             class="w-full rounded-2xl border border-zinc-700 shadow-inner transition-transform duration-500 group-hover:scale-105"
+                             onerror="this.src='https://picsum.photos/id/180/1200/800'; this.alt='placeholder'">
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+                        <i class="fa-solid fa-magnifying-glass text-5xl text-white drop-shadow-lg"></i>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-3xl glass cursor-pointer"
+                     onclick="openModal('backendModal')">
+                    <div class="bg-zinc-800/50 px-8 py-5 border-b border-zinc-700 flex items-center justify-between">
+                        <div class="font-semibold text-lg">Backend architecture</div>
+                    </div>
+                    <div class="p-6">
+                        <img src="backend-architecture.jpg" 
+                             alt="Backend architecture diagram"
+                             class="w-full rounded-2xl border border-zinc-700 shadow-inner transition-transform duration-500 group-hover:scale-105"
+                             onerror="this.src='https://picsum.photos/id/237/1200/800'; this.alt='placeholder'">
+                    </div>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+                        <i class="fa-solid fa-magnifying-glass text-5xl text-white drop-shadow-lg"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTEGRATIONS -->
+    <section id="integrations" class="py-28 bg-zinc-900/40">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-5xl lg:text-6xl font-bold tracking-tight">Connected ecosystem</h2>
+                <p class="text-zinc-400 mt-5 text-lg max-w-2xl mx-auto">
+                    All platforms and services I integrated to create a seamless automation experience.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="card-hover glass rounded-3xl p-10 text-center group">
+                    <div class="text-6xl mb-6 group-hover:scale-110 transition">💬</div>
+                    <h3 class="font-semibold text-xl">Zalo</h3>
+                    <p class="text-sm text-zinc-400 mt-1">chat + inventory alerts</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-10 text-center group">
+                    <div class="text-6xl mb-6 group-hover:scale-110 transition">📦</div>
+                    <h3 class="font-semibold text-xl">GHTK</h3>
+                    <p class="text-sm text-zinc-400 mt-1">fee + bill of lading</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-10 text-center group">
+                    <div class="text-6xl mb-6 group-hover:scale-110 transition">🖼️</div>
+                    <h3 class="font-semibold text-xl">Cloudinary</h3>
+                    <p class="text-sm text-zinc-400 mt-1">media storage</p>
+                </div>
+                <div class="card-hover glass rounded-3xl p-10 text-center group">
+                    <div class="text-6xl mb-6 group-hover:scale-110 transition">🔐</div>
+                    <h3 class="font-semibold text-xl">Clerk</h3>
+                    <p class="text-sm text-zinc-400 mt-1">auth + RBAC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section id="architecture" class="py-28">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
+            <div>
+                <span class="uppercase text-blue-400 text-sm font-semibold tracking-widest">solid foundations</span>
+                <h2 class="text-5xl lg:text-6xl font-bold tracking-tight mt-3">Architecture & design</h2>
+
+                <div class="mt-12 space-y-10">
+                    <div class="flex gap-6">
+                        <div class="w-14 h-14 shrink-0 bg-blue-900/30 rounded-2xl flex items-center justify-center text-3xl">🏛️</div>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Clean Architecture</h3>
+                            <p class="text-zinc-400 mt-2">Domain‑centric, testable, and maintainable</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-14 h-14 shrink-0 bg-blue-900/30 rounded-2xl flex items-center justify-center text-3xl">📦</div>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Unit of Work</h3>
+                            <p class="text-zinc-400 mt-2">Generic patterns + Repository for clean data access</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-14 h-14 shrink-0 bg-blue-900/30 rounded-2xl flex items-center justify-center text-3xl">🔐</div>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Clerk + Identity (RBAC / JWT)</h3>
+                            <p class="text-zinc-400 mt-2">Hybrid auth with role‑based access control for multiple platforms</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass rounded-3xl p-10 lg:p-12">
+                <h3 class="text-2xl font-semibold mb-8">Key implementation details</h3>
+                <ul class="space-y-6 text-lg">
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-check text-emerald-500 text-xl mt-1"></i>
+                        <span>Monolithic (but modular) .NET Core 10 backend</span>
+                    </li>
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-check text-emerald-500 text-xl mt-1"></i>
+                        <span>Extra web server (non-microservice) Python backend</span>
+                    </li>
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-check text-emerald-500 text-xl mt-1"></i>
+                        <span>Hangfire scheduled jobs for Zalo notifications & inventory sync</span>
+                    </li>
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-check text-emerald-500 text-xl mt-1"></i>
+                        <span>Multi‑channel automation: Zalo, GHTK</span>
+                    </li>
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-check text-emerald-500 text-xl mt-1"></i>
+                        <span>Production ready: Docker, GitHub Actions CI/CD, AWS (with NGINX)</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODALS -->
+    <div id="deployModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm"
+         onclick="if(event.target === this) closeModal('deployModal')">
+        <div class="modal-content">
+            <div class="relative p-4 max-w-[95vw] max-h-[95vh]">
+                <button onclick="closeModal('deployModal')" 
+                        class="absolute -top-3 -right-3 bg-zinc-800 text-white rounded-full w-10 h-10 flex items-center justify-center shadow-lg hover:bg-zinc-700 transition z-20">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <img src="deploying-architecture.jpg" 
+                     alt="Deployment architecture zoom"
+                     class="max-w-full max-h-[90vh] object-contain rounded-xl shadow-2xl border border-zinc-700 transition-transform duration-200"
+                     id="deployImg">
+            </div>
+        </div>
+    </div>
+
+    <div id="backendModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm"
+         onclick="if(event.target === this) closeModal('backendModal')">
+        <div class="modal-content">
+            <div class="relative p-4 max-w-[95vw] max-h-[95vh]">
+                <button onclick="closeModal('backendModal')" 
+                        class="absolute -top-3 -right-3 bg-zinc-800 text-white rounded-full w-10 h-10 flex items-center justify-center shadow-lg hover:bg-zinc-700 transition z-20">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <img src="backend-architecture.jpg" 
+                     alt="Backend architecture zoom"
+                     class="max-w-full max-h-[90vh] object-contain rounded-xl shadow-2xl border border-zinc-700 transition-transform duration-200"
+                     id="backendImg">
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-black py-16 border-t border-zinc-800/50">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold text-2xl logo-font">X</div>
+                    <span class="logo-font text-3xl font-bold tracking-tight">app-x · 121425</span>
+                </div>
+
+                <div class="text-zinc-500 text-sm">
+                    Project by <span class="text-zinc-300">NguyenQuocBinh</span> — Ho Chi Minh City · 2025–2026
+                </div>
+
+                <div class="flex gap-8 text-2xl text-zinc-500">
+                    <a href="" class="hover:text-zinc-200"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="hover:text-zinc-200"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="mt-8 text-xs text-zinc-700 text-center">
+                * this is a personal portfolio page — all diagrams and data are representative
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                const href = anchor.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('[id$="Modal"] img').forEach(img => {
+            let scale = 1;
+            const container = img.parentElement;
+            container.addEventListener('wheel', e => {
+                e.preventDefault();
+                if (e.deltaY < 0) {
+                    scale = Math.min(scale + 0.15, 6);
+                } else {
+                    scale = Math.max(scale - 0.15, 0.4);
+                }
+                img.style.transform = `scale(${scale})`;
+            });
+
+            img.addEventListener('dblclick', () => {
+                scale = 1;
+                img.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
